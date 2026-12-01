@@ -5,7 +5,7 @@
     "description": "Buy at least $500 of SPX with your own wallet and hold your qualifying SPX for at least 24 hours.\r\n\r\nOnce your 24-hour holding period is completed, you can earn 1% of your qualifying purchase amount in SPX every 24 hours, for up to 30 days.\r\n\r\nExample: $500 SPX purchase → $5 SPX daily reward → up to $150 over 30 days.\r\n\r\nYour purchase and holding period are verified on-chain.\r\n\r\nImportant: The 1% daily SPX reward is paid automatically to your wallet by the ShopinX reward system. This is separate from any XP or other platform rewards shown here.\r\n\r\nHow it works:\r\n\r\n1. Connect your BNB Chain wallet.\r\n2. Complete the purchase verification.\r\n3. Buy $500+ of SPX.\r\n4. Hold your qualifying SPX for at least 24 hours.\r\n5. Receive your daily SPX reward automatically.\r\n\r\nDetails: https://shopinx.io/creator-earn",
     "rewardName": "💰 1% Daily SPX Reward",
     "startTime": 1790110800,
-    "endTime": null,
+    "endTime": 1796428800,
     "chain": "ETHEREUM",
     "space": {
       "name": "ShopinX",
@@ -21,7 +21,7 @@
     "description": "Call your friends, have natural conversations, and help improve voice AI.\n\nComplete this Galxe quest to unlock the Buzzer role in the DataHive Discord. You and your friends can also earn DataHive points for a future airdrop through approved calls.\n\nAvailable worldwide on Android and iPhone. Talk in any language!\n\nHow it works\n1. [Install Hive Calls](https://dhive.app) and connect your DataHive account.\n2. Complete the quest to claim your Buzzer Discord role.\n3. Invite a friend through the app or share your invite link.\n4. Call each other and talk naturally. Both of you earn points for approved minutes.\n\nTalk about anything you normally would with a friend: work, travel, hobbies, plans, stories, or just catching up.\n\nNo scripts or assigned topics. Reading aloud, monologues, scripted conversations, and discussions about DataHive, Hive Calls, or earning points do not qualify for points.\n\nRecording and privacy\n\nCalls are recorded only after both participants agree. Approved recordings may be licensed to AI companies for training and testing voice AI.\n\nYour account phone number, email, and contact list are not included in customer datasets. Avoid sharing sensitive information during recorded calls.\n\n*Join the hive, claim your Buzzer role, and make your voice count!*",
     "rewardName": "",
     "startTime": 1792094400,
-    "endTime": null,
+    "endTime": 1796428800,
     "chain": "ETHEREUM",
     "space": {
       "name": "DataHive AI",
@@ -53,7 +53,7 @@
     "description": "Beep is transforming your Telegram into a lightning-fast, intelligent Agent trading terminal. Execute automated trades directly inside TG—no complex app switching required—and compete against traders worldwide!\n\n🏆 Prize Pool $20,000 in Beep Rewards\n\n📌 How to Participate\n\nStep 1: Connect your Telegram account and complete the basic Galxe social tasks.\n\nStep 2: Launch the Beep Telegram Agent and execute your first trade.\n\nStep 3: Boost your trading volume and performance to climb the leaderboard and secure your slice of the prize pool!\n\n\n👉 Ready to trade? Connect your Telegram and start your Agent trading journey now!",
     "rewardName": "",
     "startTime": null,
-    "endTime": null,
+    "endTime": 1796428800,
     "chain": "ETHEREUM",
     "space": {
       "name": "Beep AI labs",
